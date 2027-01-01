@@ -1,7 +1,7 @@
 {
   "name": "HRA Digital Services",
   "short_name": "HRA",
-  "description": "Your Digital Growth Partner",
+  "description": "HRA Digital Services is a Pakistan digital marketing agency for website development, e-commerce stores, professional video ads, branding, paid advertising and content marketing.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -18,5 +18,11 @@
       "sizes": "512x512",
       "type": "image/png"
     }
+  ],
+  "lang": "en-PK",
+  "categories": [
+    "business",
+    "marketing",
+    "productivity"
   ]
 }
