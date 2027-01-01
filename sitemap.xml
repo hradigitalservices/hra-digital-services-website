@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://hradigitalservices.github.io/hra-digital-services-website/</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image><image:loc>https://hradigitalservices.github.io/hra-digital-services-website/assets/video-ads-poster.webp</image:loc><image:title>HRA Digital Services professional video advertising packages</image:title></image:image>
+  <url><loc>https://hradigitalservices.github.io/hra-digital-services-website/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://hradigitalservices.github.io/hra-digital-services-website/assets/muhammad-hassan-raza-attari.webp</image:loc><image:title>Muhammad Hassan Raza Attari, founder of HRA Digital Services</image:title></image:image>
     <image:image><image:loc>https://hradigitalservices.github.io/hra-digital-services-website/assets/hra-cover.webp</image:loc><image:title>HRA Digital Services digital marketing agency in Pakistan</image:title></image:image>
-    <image:image><image:loc>https://hradigitalservices.github.io/hra-digital-services-website/assets/hra-logo.webp</image:loc><image:title>HRA Digital Services logo</image:title></image:image>
-  </url>
+    <image:image><image:loc>https://hradigitalservices.github.io/hra-digital-services-website/assets/video-ads-poster.webp</image:loc><image:title>HRA Digital Services professional video advertising packages</image:title></image:image>
+    <image:image><image:loc>https://hradigitalservices.github.io/hra-digital-services-website/assets/hra-logo.webp</image:loc><image:title>HRA Digital Services logo</image:title></image:image></url>
   <url><loc>https://hradigitalservices.github.io/hra-digital-services-website/privacy.html</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://hradigitalservices.github.io/hra-digital-services-website/terms.html</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
 </urlset>
